@@ -1,0 +1,42 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "branch_id": "br_ad15c1ec9a0b450b8f971a4b88a789e7",
+  "expected_head": "6587fd38228acc1b7a18f1c6c5e6e8956cb6d9b7",
+  "expected_refs": {
+    "A.R.C.H": "6587fd38228acc1b7a18f1c6c5e6e8956cb6d9b7",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "expected_tip": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+  "expected_tree": "c2107ea42d87f2080a54881fb5797212445c1a79",
+  "id": "op_2b406650b24c48bf97f734233a93694d",
+  "kind": "metadata",
+  "name": "Lydite-Test-Vault",
+  "operation": "lifecycle_decision",
+  "payload_digest": "ff2162fd52e31902a1a19a9d3b43f69622a4a6922401bdb7e5085694c08ddca7",
+  "planned_changes": [
+    {
+      "after": "9533f67e69816514d2e7dfd6ecebdab145f3dea7",
+      "before": "fec2d71f6766c000ffd746ee3bbf1355c0eef69f",
+      "path": "branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json"
+    },
+    {
+      "after": "9e3a1c40c143b34d571e0d657043c886e468c7d2",
+      "before": null,
+      "path": "history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Owner-authorized classification of observed branch responsibility; unsupported dimensions remain Unknown. Archive retention is a recorded label, not provider enforcement.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T08:40:25.798942+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "target_presence": "present"
+}
