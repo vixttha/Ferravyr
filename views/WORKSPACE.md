@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: a836e2adffcb2e008ca8ae564d74d4c416c72f85
+Projection input head: df6ae522e20c38f3b34d987f7517c0a0bd686418
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;38&#58;42&#46;165281&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;38&#58;50&#46;031904&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_eebc801247554b7881f1efd65eb3069d.json) — 8 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 7 · [Latest recorded receipt](../operations/receipts/op_a587b99fe79c4ca18d5abd9cb21eb97a.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_eebc801247554b7881f1efd65eb3069d.json) — pending; inspect actual readback; never redispatch automatically.
@@ -84,6 +84,9 @@ None recorded.
   - Recorded continuation at current revision: Use the project design catalog and owner direction before beginning development&#46;
   - [Latest decision](../workspace/memberships/mem_707b889db7964fa69afb15f7bb833d2f.json) · basis uncertainty
 - [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf
+  - [Branch context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Maintain the catalog and record decisions&#44; actual implementation and evidence independently&#46;
+  - Recorded continuation at current revision: Review the canonical idea and feature records before new design or development&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
   - Uncertainty: membership_not_evidenced

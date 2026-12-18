@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Permanent project idea and feature catalog.",
+      "next_context": "Review the canonical idea and feature records before new design or development.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Maintain the catalog and record decisions, actual implementation and evidence independently.",
+      "source_references": [
+        {
+          "path": "README.md",
+          "reference": "Pinned branch README and exact Git tree",
+          "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+        }
+      ],
+      "what_happened": "Provenistem v0.0.2.32 catalog contains eight Ferravyr design pillars as unimplemented idea and feature records."
+    },
+    "event_id": "evt_82603b53253e4770b40bc3e6cb2ee595",
+    "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
   "historical_role": "Unknown",

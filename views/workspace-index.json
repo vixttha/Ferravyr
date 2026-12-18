@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "47cfdfa8d742e79fc0a1203ca23892637f7f451e8669853fd31969a09374e75b",
+  "canonical_digest": "cdb5184eeb9cee6b46af99fd80a7b0655ed1d633e00cecdf8e2d2b242d02a93c",
   "counts": {
     "not_participating": 1,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:38:42.165281+00:00",
+  "generated_at": "2026-12-18T08:38:50.031904+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 11,
-    "latest_event_path": "history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json",
+    "history_count": 12,
+    "latest_event_path": "history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json",
     "latest_receipt_path": "operations/receipts/op_a587b99fe79c4ca18d5abd9cb21eb97a.json",
     "latest_request_path": "operations/requests/op_eebc801247554b7881f1efd65eb3069d.json",
     "pending": [
@@ -134,7 +134,7 @@
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "a836e2adffcb2e008ca8ae564d74d4c416c72f85",
+  "source_head": "df6ae522e20c38f3b34d987f7517c0a0bd686418",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -271,10 +271,28 @@
     {
       "activity": "Unknown",
       "authority_status": "external_verification_required",
-      "branch_context": null,
+      "branch_context": {
+        "data": {
+          "description": "Permanent project idea and feature catalog.",
+          "next_context": "Review the canonical idea and feature records before new design or development.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Maintain the catalog and record decisions, actual implementation and evidence independently.",
+          "source_references": [
+            {
+              "path": "README.md",
+              "reference": "Pinned branch README and exact Git tree",
+              "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+            }
+          ],
+          "what_happened": "Provenistem v0.0.2.32 catalog contains eight Ferravyr design pillars as unimplemented idea and feature records."
+        },
+        "event_id": "evt_82603b53253e4770b40bc3e6cb2ee595",
+        "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+      },
       "branch_id": "br_bc9cf016b6ec4109b05850775f452a39",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context_status": "recorded_current_revision",
       "continuation": [],
       "current_presence": "present",
       "decision": null,
