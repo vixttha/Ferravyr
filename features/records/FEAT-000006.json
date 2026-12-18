@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000006",
+  "title": "Headquarters",
+  "summary": "Walkable upgradeable hangars and outdoor testing",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate the specified capability in an approved playable build."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

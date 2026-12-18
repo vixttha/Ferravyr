@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000008",
+  "title": "Ownership",
+  "summary": "Persistent machines, facilities and progression",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate the specified capability in an approved playable build."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

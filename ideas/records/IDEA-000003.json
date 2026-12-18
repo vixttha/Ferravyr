@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000003",
+  "title": "Engineering",
+  "summary": "Manufacturer variants, upgrades and curated appearance presets",
+  "kind": "process",
+  "origin": {
+    "created_by": "human",
+    "source": "Ferravyr design conversation"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "gameplay"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

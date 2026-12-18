@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000001",
+  "title": "Mechanical animals",
+  "summary": "Pilot animal-inspired machines individually",
+  "kind": "process",
+  "origin": {
+    "created_by": "human",
+    "source": "Ferravyr design conversation"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "gameplay"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}
