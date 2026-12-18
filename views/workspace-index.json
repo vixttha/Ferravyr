@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "245afcf0901f693738cad918f1683d8d601a72d8ad11887231f8894400db47ee",
+  "canonical_digest": "b31fb810764f4e895dbaf50d9f801e7cf789eccda05d9fe4fce8b9d5228face9",
   "counts": {
     "not_participating": 1,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:40:07.879656+00:00",
+  "generated_at": "2026-12-18T08:40:16.283192+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 14,
     "latest_event_path": "history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json",
-    "latest_receipt_path": "operations/receipts/op_814a31b9573c419a812616f0798796b7.json",
+    "latest_receipt_path": "operations/receipts/op_d537108fa5cb46d5bcb875352a334036.json",
     "latest_request_path": "operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json"
-      }
-    ],
-    "receipt_count": 10,
+    "pending": [],
+    "receipt_count": 11,
     "request_count": 11
   },
   "last_observed_at": "2026-12-18T08:30:43.030858+00:00",
@@ -129,12 +123,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "24cec2bcfacc8727bf51fbb558ccddd9b4934cca",
+  "source_head": "2baefaa59311f6153f71f378e553f3de3513fba5",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -210,8 +204,7 @@
       "scopes": [],
       "tip": "047372d8e7a00b18467351ed8be0b00df2a006f0",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {

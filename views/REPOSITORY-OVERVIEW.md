@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: 24cec2bcfacc8727bf51fbb558ccddd9b4934cca
+Projection input head: 2baefaa59311f6153f71f378e553f3de3513fba5
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;40&#58;07&#46;879656&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;40&#58;16&#46;283192&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 6 | Present: 6 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json) — 11 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 10 · [Latest recorded receipt](../operations/receipts/op_814a31b9573c419a812616f0798796b7.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_d537108fa5cb46d5bcb875352a334036.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 14. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -84,10 +83,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Unknown / Snapshot
   - Activity / completion / integration / restrictions: Dormant / Unknown / Unknown / Read&#45;only
   - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd · [classification](../history/events/evt_babc27bb18834e838c78ed881d73cd39.json) · 3 event(s) · [Context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json): Retired first canonical A&#46;R&#46;C&#46;H generation&#44; retained at its exact original head&#46; (recorded_current_revision)
-- [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 047372d8e7a00b18467351ed8be0b00df2a006f0 · [context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json) · [Context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json): Permanent project test case and evidence vault&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 047372d8e7a00b18467351ed8be0b00df2a006f0 · [context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json) · 2 event(s) · [Context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json): Permanent project test case and evidence vault&#46; (recorded_current_revision)
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: System / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Not Started / Unknown / Unknown
