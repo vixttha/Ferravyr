@@ -83,12 +83,12 @@
       "tip": "79211131853811f5587f07d127e7bcc9774fef49"
     },
     {
-      "activity": "Unknown",
+      "activity": "Dormant",
       "attention": [
         "metadata_operation_reconciliation_required"
       ],
       "bound_default_name": false,
-      "classification_provenance": "recorded_not_authenticated",
+      "classification_provenance": "decision_recorded_not_authenticated",
       "completion": "Unknown",
       "context": {
         "data": {
@@ -115,7 +115,7 @@
       "disposition": "Unknown",
       "first_seen": "2026-12-18T08:30:43.030858+00:00",
       "freshness": "fresh",
-      "historical_role": "Unknown",
+      "historical_role": "Snapshot",
       "history": [
         {
           "after": {
@@ -203,6 +203,86 @@
           "path": "history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json",
           "recorded_at": "2026-12-18T08:34:01.108803+00:00",
           "source": "github:rest"
+        },
+        {
+          "after": {
+            "name": "arch-preserved/retired-generation-1-b704e703a55f",
+            "presence": "present",
+            "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+          },
+          "before": {
+            "name": "arch-preserved/retired-generation-1-b704e703a55f",
+            "presence": "present",
+            "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+          },
+          "chronology": "occurrence_unavailable",
+          "decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "arch-preserved/retired-generation-1-b704e703a55f",
+              "presence": "present",
+              "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+            },
+            "after_classification": {
+              "activity": "Dormant",
+              "completion": "Unknown",
+              "disposition": "Unknown",
+              "historical_role": "Snapshot",
+              "integration": "Unknown",
+              "purpose": "Infrastructure",
+              "restrictions": "Read-only"
+            },
+            "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+            "before": {
+              "name": "arch-preserved/retired-generation-1-b704e703a55f",
+              "presence": "present",
+              "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+            },
+            "before_classification": {
+              "activity": "Unknown",
+              "completion": "Unknown",
+              "disposition": "Unknown",
+              "historical_role": "Unknown",
+              "integration": "Unknown",
+              "purpose": "Unknown",
+              "restrictions": "Unknown"
+            },
+            "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+            "corrects": null,
+            "dependency_review": null,
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-18T08:34:52.496076+00:00",
+                "reference": "https://github.com/vixttha/Ferravyr/tree/b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+                "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+                "source": "GitHub"
+              }
+            ],
+            "expected_head": "9f1292da019f9b9f238006f5889cce8127d09228",
+            "id": "evt_babc27bb18834e838c78ed881d73cd39",
+            "kind": "classification",
+            "lessons": null,
+            "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+            "occurred_at": null,
+            "preservation_plan": null,
+            "previous_lifecycle_id": null,
+            "reason": "Owner-authorized classification of observed branch responsibility; unsupported dimensions remain Unknown. Archive retention is a recorded label, not provider enforcement.",
+            "recorded_at": "2026-12-18T08:34:52.496076+00:00",
+            "replacement_branch_id": null,
+            "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+            "retirement_id": null,
+            "schema_version": 1,
+            "tree": "6cefac3719ce8b66714ecd6bd14d0bd47e7ca626",
+            "workspace_membership_id": null
+          },
+          "id": "evt_babc27bb18834e838c78ed881d73cd39",
+          "kind": "classification",
+          "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+          "occurred_at": null,
+          "path": "history/events/evt_babc27bb18834e838c78ed881d73cd39.json",
+          "recorded_at": "2026-12-18T08:34:52.496076+00:00",
+          "source": "github:rest"
         }
       ],
       "id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
@@ -222,12 +302,12 @@
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json",
       "relationship_status": "not_evaluated",
       "reports": [],
       "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-      "restrictions": "Unknown",
+      "restrictions": "Read-only",
       "schema_version": 1,
       "source_reference": {
         "commit": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
@@ -486,7 +566,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "8fed3453ddc24083ea6f7cb77bf3bb9cb8c795b1acf086f66bea77dd7ecfa7b8",
+  "canonical_digest": "72774e695a2f505e0d9cbd0acf6e119d35a0f8ce789b840a4b3c5492231075aa",
   "counts": {
     "absent": 0,
     "present": 6,
@@ -495,11 +575,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:34:53.086486+00:00",
+  "generated_at": "2026-12-18T08:35:01.733768+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 8,
-    "latest_event_path": "history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json",
+    "history_count": 9,
+    "latest_event_path": "history/events/evt_babc27bb18834e838c78ed881d73cd39.json",
     "latest_receipt_path": "operations/receipts/op_6617ebc220984973b8db76301fb84386.json",
     "latest_request_path": "operations/requests/op_1b3a22bcec2d45c4a8424aea9db0ace0.json",
     "pending": [
@@ -545,7 +625,7 @@
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "9f1292da019f9b9f238006f5889cce8127d09228",
+  "source_head": "99a4d46f64316855e70f94c266e5d1b609d7a499",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

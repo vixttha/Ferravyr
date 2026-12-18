@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 9f1292da019f9b9f238006f5889cce8127d09228
+Projection input head: 99a4d46f64316855e70f94c266e5d1b609d7a499
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;34&#58;53&#46;086486&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;35&#58;01&#46;733768&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_babc27bb18834e838c78ed881d73cd39.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_1b3a22bcec2d45c4a8424aea9db0ace0.json) — 3 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 2 · [Latest recorded receipt](../operations/receipts/op_6617ebc220984973b8db76301fb84386.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_1b3a22bcec2d45c4a8424aea9db0ace0.json) — pending; inspect actual readback; never redispatch automatically.
@@ -72,7 +72,7 @@ None recorded.
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 79211131853811f5587f07d127e7bcc9774fef49
   - Uncertainty: membership_not_evidenced
-- [arch&#45;preserved&#47;retired&#45;generation&#45;1&#45;b704e703a55f](../branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd
+- [arch&#45;preserved&#47;retired&#45;generation&#45;1&#45;b704e703a55f](../branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd
   - [Branch context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json): Retired first canonical A&#46;R&#46;C&#46;H generation&#44; retained at its exact original head&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): No ongoing development scope&#59; retained as immutable historical evidence by owner direction&#46;
   - Recorded continuation at current revision: Refer to the current A&#46;R&#46;C&#46;H branch for operational use&#59; preserve this ref and its history&#46;

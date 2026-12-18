@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "arch-preserved/retired-generation-1-b704e703a55f",
+    "presence": "present",
+    "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+  },
+  "after_classification": {
+    "activity": "Dormant",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Snapshot",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Read-only"
+  },
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "arch-preserved/retired-generation-1-b704e703a55f",
+    "presence": "present",
+    "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:34:52.496076+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+      "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "9f1292da019f9b9f238006f5889cce8127d09228",
+  "id": "evt_babc27bb18834e838c78ed881d73cd39",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Owner-authorized classification of observed branch responsibility; unsupported dimensions remain Unknown. Archive retention is a recorded label, not provider enforcement.",
+  "recorded_at": "2026-12-18T08:34:52.496076+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "6cefac3719ce8b66714ecd6bd14d0bd47e7ca626",
+  "workspace_membership_id": null
+}
