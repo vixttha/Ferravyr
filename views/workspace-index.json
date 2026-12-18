@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "17ec5c8b3ee37fe4782ea77bdce96d02f5776d2b31bc65edd92df20f2aaf0cce",
+  "canonical_digest": "c26cbbd7843b3f51a652aa3b54ce222290d11dcc8e53b8925e79accf9ae2d135",
   "counts": {
     "not_participating": 1,
     "participating": 0,
@@ -8,20 +8,20 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:42:46.471519+00:00",
+  "generated_at": "2026-12-18T08:55:10.081998+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 17,
-    "latest_event_path": "history/events/evt_71cff231a3514a399b8f3cd5869b3c59.json",
+    "history_count": 19,
+    "latest_event_path": "history/events/evt_e7db1759af1e405fa969269d86f9c38f.json",
     "latest_receipt_path": "operations/receipts/op_1c1cd77b2a0d4f70b3886e9620439277.json",
     "latest_request_path": "operations/requests/op_3a8d6acd7242496c97c762aaad89e037.json",
     "pending": [],
     "receipt_count": 16,
     "request_count": 16
   },
-  "last_observed_at": "2026-12-18T08:30:43.030858+00:00",
-  "last_successful_observation_at": "2026-12-18T08:30:43.030858+00:00",
-  "last_successful_observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "last_observed_at": "2026-12-18T08:55:10.053319+00:00",
+  "last_successful_observation_at": "2026-12-18T08:55:10.053319+00:00",
+  "last_successful_observation_id": "obs_e468b1cb1626477797121196a1ec5fa9",
   "limitations": [],
   "not_participating": [
     {
@@ -88,7 +88,7 @@
         "workspace/memberships/mem_a43ac7adc0ae4549b481d3f176d7da7c.json"
       ],
       "name": "arch-preserved/retired-generation-1-b704e703a55f",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json",
       "recorded_membership": "Not Participating",
@@ -103,20 +103,20 @@
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
-  "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+  "observation_id": "obs_e468b1cb1626477797121196a1ec5fa9",
+  "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
   "observation_provenance": {
     "activity": {},
-    "completed_at": "2026-12-18T08:30:42Z",
+    "completed_at": "2026-12-18T08:55:09.468Z",
     "metadata": {
       "activity": "not_requested",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "GitHub REST visible branch inventory; two matching complete readings; owner-directed canonical generation migration",
+    "reference": "GitHub REST visible inventory: two matching complete readings and empty second page; owner-directed refresh after Provenistem native validation",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-18T08:30:40Z"
+    "started_at": "2026-12-18T08:55:08.416Z"
   },
   "observation_source": "github:rest",
   "operational_status": {
@@ -128,7 +128,7 @@
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "65976229b08ee1b5590e535207c9eb3bf36d2cbe",
+  "source_head": "0a1c111f29e11efab9928f71beab1b3691bc8cf4",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -149,13 +149,13 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "A.R.C.H",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "79211131853811f5587f07d127e7bcc9774fef49",
+      "tip": "0a1c111f29e11efab9928f71beab1b3691bc8cf4",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -224,7 +224,7 @@
         "workspace/memberships/mem_7fa213406f4343aea742cdef67cb1353.json"
       ],
       "name": "Lydite-Test-Vault",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json",
       "recorded_membership": "Unresolved",
@@ -297,7 +297,7 @@
         "workspace/memberships/mem_707b889db7964fa69afb15f7bb833d2f.json"
       ],
       "name": "main",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "System",
       "record_path": "branches/records/br_75d827c4106b42178f6fadbb77f26439.json",
       "recorded_membership": "Unresolved",
@@ -330,7 +330,7 @@
       },
       "branch_id": "br_bc9cf016b6ec4109b05850775f452a39",
       "completion": "Unknown",
-      "context_status": "recorded_current_revision",
+      "context_status": "recorded_prior_revision",
       "continuation": [],
       "current_presence": "present",
       "decision": {
@@ -370,14 +370,16 @@
         "workspace/memberships/mem_63b6a9ec36a044bc91254183e8bd79d9.json"
       ],
       "name": "Provenistem",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_bc9cf016b6ec4109b05850775f452a39.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
-      "uncertainty": []
+      "tip": "10a8e3adc96c036659832b60f1b700efb13eebce",
+      "uncertainty": [
+        "decision_tip_changed"
+      ]
     },
     {
       "activity": "Unknown",
@@ -443,7 +445,7 @@
         "workspace/memberships/mem_0928da8ea70146e9a3f6cbaf6dc21c34.json"
       ],
       "name": "Veraphify",
-      "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+      "observation_path": "observations/runs/obs_e468b1cb1626477797121196a1ec5fa9.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_5921029118fa46b581b2aed78cef7c43.json",
       "recorded_membership": "Unresolved",

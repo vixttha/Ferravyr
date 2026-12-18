@@ -4,17 +4,17 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 65976229b08ee1b5590e535207c9eb3bf36d2cbe
+Projection input head: 0a1c111f29e11efab9928f71beab1b3691bc8cf4
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;42&#58;46&#46;471519&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;55&#58;10&#46;081998&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
-Last attempted observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;18T08&#58;55&#58;10&#46;053319&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;18T08&#58;55&#58;10&#46;053319&#43;00&#58;00
 
 Observation source: github&#58;rest
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_71cff231a3514a399b8f3cd5869b3c59.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_e7db1759af1e405fa969269d86f9c38f.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_3a8d6acd7242496c97c762aaad89e037.json) — 16 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 16 · [Latest recorded receipt](../operations/receipts/op_1c1cd77b2a0d4f70b3886e9620439277.json); historical outcomes are not current host proof.
 
@@ -73,7 +73,7 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (5)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 79211131853811f5587f07d127e7bcc9774fef49
+- [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 0a1c111f29e11efab9928f71beab1b3691bc8cf4
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 047372d8e7a00b18467351ed8be0b00df2a006f0
   - [Branch context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json): Permanent project test case and evidence vault&#46; (recorded_current_revision)
@@ -85,11 +85,12 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;
   - Recorded continuation at current revision: Use the project design catalog and owner direction before beginning development&#46;
   - [Latest decision](../workspace/memberships/mem_707b889db7964fa69afb15f7bb833d2f.json) · basis uncertainty
-- [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf
-  - [Branch context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_current_revision)
+- [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 10a8e3adc96c036659832b60f1b700efb13eebce
+  - [Branch context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_prior_revision)
   - Recorded remaining context (does not discharge scope obligations): Maintain the catalog and record decisions&#44; actual implementation and evidence independently&#46;
-  - Recorded continuation at current revision: Review the canonical idea and feature records before new design or development&#46;
+  - Prior-revision continuation (reconcile before use): Review the canonical idea and feature records before new design or development&#46;
   - [Latest decision](../workspace/memberships/mem_63b6a9ec36a044bc91254183e8bd79d9.json) · basis uncertainty
+  - Uncertainty: decision_tip_changed
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
   - [Branch context](../history/events/evt_c23c7355f6b341378544363b92415d69.json): Permanent revision&#45;bound code and evidence navigation infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Import and verify actual Ferravyr source evidence as implementation becomes available&#46;

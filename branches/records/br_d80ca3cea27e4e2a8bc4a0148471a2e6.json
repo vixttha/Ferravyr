@@ -7,8 +7,8 @@
   "id": "br_d80ca3cea27e4e2a8bc4a0148471a2e6",
   "identity_state": "observed",
   "integration": "Unknown",
-  "last_observation": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
-  "last_seen": "2026-12-18T08:30:43.030858+00:00",
+  "last_observation": "obs_e468b1cb1626477797121196a1ec5fa9",
+  "last_seen": "2026-12-18T08:55:10.053319+00:00",
   "name": "A.R.C.H",
   "possible_predecessors": [],
   "presence": "present",
@@ -18,5 +18,5 @@
   "restrictions": "Unknown",
   "schema_version": 1,
   "system_branch": true,
-  "tip": "79211131853811f5587f07d127e7bcc9774fef49"
+  "tip": "0a1c111f29e11efab9928f71beab1b3691bc8cf4"
 }

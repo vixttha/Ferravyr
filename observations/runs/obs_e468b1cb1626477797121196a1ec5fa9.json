@@ -1,0 +1,32 @@
+{
+  "coverage": "complete",
+  "expected_head": "0a1c111f29e11efab9928f71beab1b3691bc8cf4",
+  "id": "obs_e468b1cb1626477797121196a1ec5fa9",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-18T08:55:09.468Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "GitHub REST visible inventory: two matching complete readings and empty second page; owner-directed refresh after Provenistem native validation",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-18T08:55:08.416Z"
+  },
+  "recorded_at": "2026-12-18T08:55:10.053319+00:00",
+  "refs": {
+    "A.R.C.H": "0a1c111f29e11efab9928f71beab1b3691bc8cf4",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "10a8e3adc96c036659832b60f1b700efb13eebce",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "source": "github:rest"
+}
