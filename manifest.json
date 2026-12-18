@@ -1,5 +1,11 @@
 {
   "canonical_branch": "A.R.C.H",
+  "canonical_generation": {
+    "migration_request_id": "op_ad31e3e914e4497cabe6fb8d5279dba9",
+    "number": 2,
+    "preserved_head": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "preserved_ref": "arch-preserved/retired-generation-1-b704e703a55f"
+  },
   "default_branch": "main",
   "id": "repo_49c06a679f5b489da54dabb196cfef93",
   "installed_at": "2026-12-18T08:13:28.314285+00:00",

@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: b704e703a55f70b3f8e326a2c1386f102c6d8cdd
+Projection input head: ba4a0f4dcd7a7db1cb9da98fe376c319a14041a7
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;29&#58;07&#46;907885&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;29&#58;55&#46;257373&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
