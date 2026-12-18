@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Provenistem",
+    "presence": "present",
+    "tip": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Active",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "Provenistem",
+    "presence": "present",
+    "tip": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_bc9cf016b6ec4109b05850775f452a39",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:39:07.183777+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+      "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "b876cb6a80b0613e4ee30152b19ade2157cf031e",
+  "id": "evt_a6f6f7ec8e2d4e35a01d50fbb0d60faf",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Owner-authorized classification of observed branch responsibility; unsupported dimensions remain Unknown. Archive retention is a recorded label, not provider enforcement.",
+  "recorded_at": "2026-12-18T08:39:07.183777+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "2dc3f8db503488f8d09a8a0bdc956a72cd9e8879",
+  "workspace_membership_id": null
+}
