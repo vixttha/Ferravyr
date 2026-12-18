@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: e7913608748ad479b3cb1d14879afeb0349ab813
+Projection input head: 11b45e6393a166f87f647b0339c483ca7818da2b
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;36&#58;57&#46;431851&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;37&#58;09&#46;117996&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -32,7 +32,7 @@ Known identities: 6 | Present: 6 | Absent: 0 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_0da8db5da78246a9a50028efc513a99e.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_8fbd6499b8c4409eb4b14a70edef875f.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_0da8db5da78246a9a50028efc513a99e.json) — pending; inspect actual readback; never redispatch automatically.
@@ -43,7 +43,7 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 10. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 11. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
 [Latest observation receipt](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json)
 
@@ -62,11 +62,11 @@ Choose a purpose or historical role independently of disposition. Unknown means 
 
 Use compact, explained search results for selective inspection; follow the canonical record and exact context event. Search matches may come from prior revisions or scope evidence, not current instructions.
 
-- Purpose: Infrastructure 1; Unknown 5
-- Disposition: Unknown 6
+- Purpose: Infrastructure 1; System 1; Unknown 4
+- Disposition: Active 1; Unknown 5
 - Historical role: Snapshot 1; Unknown 5
 - Activity: Dormant 1; Unknown 5
-- Completion: Unknown 6
+- Completion: Not Started 1; Unknown 5
 - Integration: Unknown 6
 - Restrictions: Read&#45;only 1; Unknown 5
 
@@ -89,9 +89,9 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 047372d8e7a00b18467351ed8be0b00df2a006f0 · [discovered](../history/events/evt_3ecb14f5c8b24b1db7444880700ff13e.json) · 1 event(s)
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) (default branch) — present / fresh / identity observed / metadata_operation_reconciliation_required
-  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
-  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802 · [context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_0da8db5da78246a9a50028efc513a99e.json) · [Context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
+  - Purpose / disposition / historical role: System / Active / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Not Started / Unknown / Unknown
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802 · [classification](../history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_0da8db5da78246a9a50028efc513a99e.json) · [Context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
 - [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
