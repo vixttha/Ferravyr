@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Retired first canonical A.R.C.H generation, retained at its exact original head.",
+      "next_context": "Refer to the current A.R.C.H branch for operational use; preserve this ref and its history.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "No ongoing development scope; retained as immutable historical evidence by owner direction.",
+      "source_references": [
+        {
+          "path": "README.md",
+          "reference": "Pinned branch README and exact Git tree",
+          "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+        }
+      ],
+      "what_happened": "Owner-authorized native generation migration preserved this branch at the prior verified canonical commit."
+    },
+    "event_id": "evt_e49a66c6a2be4f75bc8f655f98096425",
+    "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-18T08:30:43.030858+00:00",
   "historical_role": "Unknown",

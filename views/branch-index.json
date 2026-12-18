@@ -90,7 +90,26 @@
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context": {
+        "data": {
+          "description": "Retired first canonical A.R.C.H generation, retained at its exact original head.",
+          "next_context": "Refer to the current A.R.C.H branch for operational use; preserve this ref and its history.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "No ongoing development scope; retained as immutable historical evidence by owner direction.",
+          "source_references": [
+            {
+              "path": "README.md",
+              "reference": "Pinned branch README and exact Git tree",
+              "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+            }
+          ],
+          "what_happened": "Owner-authorized native generation migration preserved this branch at the prior verified canonical commit."
+        },
+        "event_id": "evt_e49a66c6a2be4f75bc8f655f98096425",
+        "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+      },
+      "context_status": "recorded_current_revision",
       "current_presence": "present",
       "default_branch": false,
       "disposition": "Unknown",
@@ -112,6 +131,77 @@
           "occurred_at": null,
           "path": "history/events/evt_5688dfa19d9048b0af53dbbb11f148c7.json",
           "recorded_at": "2026-12-18T08:30:43.030858+00:00",
+          "source": "github:rest"
+        },
+        {
+          "after": {
+            "name": "arch-preserved/retired-generation-1-b704e703a55f",
+            "presence": "present",
+            "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+          },
+          "before": {
+            "name": "arch-preserved/retired-generation-1-b704e703a55f",
+            "presence": "present",
+            "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+          },
+          "chronology": "occurrence_unavailable",
+          "context_decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "arch-preserved/retired-generation-1-b704e703a55f",
+              "presence": "present",
+              "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+            },
+            "after_context": {
+              "description": "Retired first canonical A.R.C.H generation, retained at its exact original head.",
+              "next_context": "Refer to the current A.R.C.H branch for operational use; preserve this ref and its history.",
+              "pull_requests": [],
+              "relationships": [],
+              "remaining": "No ongoing development scope; retained as immutable historical evidence by owner direction.",
+              "source_references": [
+                {
+                  "path": "README.md",
+                  "reference": "Pinned branch README and exact Git tree",
+                  "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+                }
+              ],
+              "what_happened": "Owner-authorized native generation migration preserved this branch at the prior verified canonical commit."
+            },
+            "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+            "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+            "before": {
+              "name": "arch-preserved/retired-generation-1-b704e703a55f",
+              "presence": "present",
+              "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+            },
+            "before_context": null,
+            "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-18T08:34:01.108803+00:00",
+                "reference": "https://github.com/vixttha/Ferravyr/tree/b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+                "revision": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+                "source": "GitHub"
+              }
+            ],
+            "expected_head": "a46bdf57b5760e8ff250e611aca83b6e28f818d1",
+            "id": "evt_e49a66c6a2be4f75bc8f655f98096425",
+            "kind": "context",
+            "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+            "occurred_at": null,
+            "previous_context_id": null,
+            "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+            "recorded_at": "2026-12-18T08:34:01.108803+00:00",
+            "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+            "schema_version": 1
+          },
+          "id": "evt_e49a66c6a2be4f75bc8f655f98096425",
+          "kind": "context",
+          "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+          "occurred_at": null,
+          "path": "history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json",
+          "recorded_at": "2026-12-18T08:34:01.108803+00:00",
           "source": "github:rest"
         }
       ],
@@ -396,7 +486,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "8347c76863ed82c5f80334ca6c15ede93b4825a03a6bd08e12322053ff11a708",
+  "canonical_digest": "670f02c6eb0fb0ce874df4e72f9d7e4e3f7a765991ba259d5f198d26b02f412c",
   "counts": {
     "absent": 0,
     "present": 6,
@@ -405,11 +495,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:34:01.851648+00:00",
+  "generated_at": "2026-12-18T08:34:22.574548+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 7,
-    "latest_event_path": "history/events/evt_62073296e4cf4a93b580466f38d77ec9.json",
+    "history_count": 8,
+    "latest_event_path": "history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json",
     "latest_receipt_path": "operations/receipts/op_0e1b3f124ec342c7a639a30629329f72.json",
     "latest_request_path": "operations/requests/op_25baa9ee346d428e93737efbca48173b.json",
     "pending": [
@@ -455,7 +545,7 @@
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "a46bdf57b5760e8ff250e611aca83b6e28f818d1",
+  "source_head": "9077fb6a77b2f217b3df0e039a1625c19564fefd",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
