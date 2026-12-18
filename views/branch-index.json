@@ -1246,7 +1246,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "ec81ece07eb9386e6d02669c9a8ef048ffef95396e0d2e2408b9c2cfb6692d78",
+  "canonical_digest": "0b9227d66031437b7b3d5bcdf582128fec4ea010a28e4c0bec9eb88fdbdb000d",
   "counts": {
     "absent": 0,
     "present": 6,
@@ -1255,7 +1255,7 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:42:30.731078+00:00",
+  "generated_at": "2026-12-18T08:42:38.604887+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 17,
@@ -1305,7 +1305,7 @@
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "89c86bb8d6fab495dc0b2f021aab85e9dd7d896c",
+  "source_head": "68b90f58a23df25e73b842ff20acbcb68b023855",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

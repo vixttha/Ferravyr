@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 89c86bb8d6fab495dc0b2f021aab85e9dd7d896c
+Projection input head: 68b90f58a23df25e73b842ff20acbcb68b023855
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;42&#58;30&#46;731078&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;42&#58;38&#46;604887&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -95,4 +95,5 @@ None recorded.
   - [Branch context](../history/events/evt_c23c7355f6b341378544363b92415d69.json): Permanent revision&#45;bound code and evidence navigation infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Import and verify actual Ferravyr source evidence as implementation becomes available&#46;
   - Recorded continuation at current revision: Use the native read and verification instructions&#59; do not infer a game implementation or release&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_0928da8ea70146e9a3f6cbaf6dc21c34.json) · basis uncertainty
+  - Uncertainty: metadata_operation_reconciliation_required
