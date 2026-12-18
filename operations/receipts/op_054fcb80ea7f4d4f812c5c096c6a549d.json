@@ -1,0 +1,34 @@
+{
+  "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+  "changed_records": [
+    {
+      "after": "2c74c81877d7c6f0f8316134e27e21bed4da4618",
+      "before": null,
+      "path": "workspace/memberships/mem_a43ac7adc0ae4549b481d3f176d7da7c.json"
+    }
+  ],
+  "expected_head": "c21bc89b3da630fb64db2e7899b84f40d33d4649",
+  "id": "op_054fcb80ea7f4d4f812c5c096c6a549d",
+  "intent_head": "28e1277836c06344df90c63d60bdb64765b9f72f",
+  "kind": "metadata",
+  "limitations": [],
+  "observed_head": "c21bc89b3da630fb64db2e7899b84f40d33d4649",
+  "observed_refs": {
+    "A.R.C.H": "c21bc89b3da630fb64db2e7899b84f40d33d4649",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "observed_tree": "2fde54e9c94f6be31297fd7e5677a61e1b6f8753",
+  "operation": "workspace_decision",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-18T08:35:58.978816+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "request_id": "op_bd4d27f9a9734e66a12fbba80b3e8905",
+  "schema_version": 1
+}
