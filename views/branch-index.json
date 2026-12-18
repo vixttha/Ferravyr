@@ -378,9 +378,7 @@
     },
     {
       "activity": "Unknown",
-      "attention": [
-        "metadata_operation_reconciliation_required"
-      ],
+      "attention": [],
       "bound_default_name": true,
       "classification_provenance": "decision_recorded_not_authenticated",
       "completion": "Not Started",
@@ -592,7 +590,6 @@
       "observation_recorded_at": "2026-12-18T08:30:43.030858+00:00",
       "observation_source": "github:rest",
       "observed_activity": null,
-      "pending_metadata_operation_path": "operations/requests/op_0da8db5da78246a9a50028efc513a99e.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -736,7 +733,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "bdbd962bfc2b8377a9b6b9b8f68b95b21c82127f57c079c113097a6b32c378a3",
+  "canonical_digest": "11ee7ed62895af3d19bb67179b7a8ed553d12909f054bbd9be45b09e4b496c76",
   "counts": {
     "absent": 0,
     "present": 6,
@@ -745,21 +742,15 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:37:09.117996+00:00",
+  "generated_at": "2026-12-18T08:37:52.271534+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 11,
     "latest_event_path": "history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json",
-    "latest_receipt_path": "operations/receipts/op_8fbd6499b8c4409eb4b14a70edef875f.json",
+    "latest_receipt_path": "operations/receipts/op_467f91817d8c483da9f498fd58862746.json",
     "latest_request_path": "operations/requests/op_0da8db5da78246a9a50028efc513a99e.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_0da8db5da78246a9a50028efc513a99e.json"
-      }
-    ],
-    "receipt_count": 5,
+    "pending": [],
+    "receipt_count": 6,
     "request_count": 6
   },
   "last_observed_at": "2026-12-18T08:30:43.030858+00:00",
@@ -791,11 +782,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "11b45e6393a166f87f647b0339c483ca7818da2b",
+  "source_head": "c8a1e35022bbc367ade7d81bdf4e1ea111d71c58",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
