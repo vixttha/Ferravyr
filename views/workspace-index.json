@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "72774e695a2f505e0d9cbd0acf6e119d35a0f8ce789b840a4b3c5492231075aa",
+  "canonical_digest": "8290dd09b3b649d4fa9c030ea49c05165bce575a29147d37693c550b4da4ebe4",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:35:01.733768+00:00",
+  "generated_at": "2026-12-18T08:35:11.676522+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 9,
     "latest_event_path": "history/events/evt_babc27bb18834e838c78ed881d73cd39.json",
-    "latest_receipt_path": "operations/receipts/op_6617ebc220984973b8db76301fb84386.json",
+    "latest_receipt_path": "operations/receipts/op_3d46989dd3e043298028b28706c18528.json",
     "latest_request_path": "operations/requests/op_1b3a22bcec2d45c4a8424aea9db0ace0.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_1b3a22bcec2d45c4a8424aea9db0ace0.json"
-      }
-    ],
-    "receipt_count": 2,
+    "pending": [],
+    "receipt_count": 3,
     "request_count": 3
   },
   "last_observed_at": "2026-12-18T08:30:43.030858+00:00",
@@ -55,12 +49,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "99a4d46f64316855e70f94c266e5d1b609d7a499",
+  "source_head": "5d348ebbe0be49006408fa852ba439046f6742e2",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -136,8 +130,7 @@
       "scopes": [],
       "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {
