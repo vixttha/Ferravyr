@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "arch-preserved/retired-generation-1-b704e703a55f",
+    "presence": "present",
+    "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+  },
+  "before": null,
+  "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+  "id": "evt_5688dfa19d9048b0af53dbbb11f148c7",
+  "kind": "discovered",
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "recorded_at": "2026-12-18T08:30:43.030858+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1
+}

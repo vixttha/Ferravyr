@@ -4,25 +4,25 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: 58b88964040b368e486e9044f8750137a51db754
+Projection input head: 79211131853811f5587f07d127e7bcc9774fef49
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;30&#58;20&#46;120022&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;044402&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
 Observation source: github&#58;rest
 
-Last attempted observation: 2026&#45;12&#45;18T08&#58;13&#58;28&#46;314590&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;18T08&#58;13&#58;28&#46;314590&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00&#58;00
 
 [Workspace Branch Coordination](WORKSPACE.md) · [Machine-readable index](branch-index.json)
 
 Recorded SHAs are references, not backups. Source reachability, dependencies and classification authority are not verified by this view.
 
-Known identities: 5 | Present: 5 | Absent: 0 | Unresolved: 0
+Known identities: 6 | Present: 6 | Absent: 0 | Unresolved: 0
 
 
 ## Start here
@@ -32,7 +32,7 @@ Known identities: 5 | Present: 5 | Absent: 0 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_f4946050ffc345e38dbd97c61709ecae.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_62073296e4cf4a93b580466f38d77ec9.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json) — 1 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 1 · [Latest recorded receipt](../operations/receipts/op_0e1b3f124ec342c7a639a30629329f72.json); historical outcomes are not current host proof.
 
@@ -42,9 +42,9 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 5. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 7. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
-[Latest observation receipt](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json)
+[Latest observation receipt](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json)
 
 
 Observation configuration: manual | External triggering: not established by saved view
@@ -61,13 +61,13 @@ Choose a purpose or historical role independently of disposition. Unknown means 
 
 Use compact, explained search results for selective inspection; follow the canonical record and exact context event. Search matches may come from prior revisions or scope evidence, not current instructions.
 
-- Purpose: Unknown 5
-- Disposition: Unknown 5
-- Historical role: Unknown 5
-- Activity: Unknown 5
-- Completion: Unknown 5
-- Integration: Unknown 5
-- Restrictions: Unknown 5
+- Purpose: Unknown 6
+- Disposition: Unknown 6
+- Historical role: Unknown 6
+- Activity: Unknown 6
+- Completion: Unknown 6
+- Integration: Unknown 6
+- Restrictions: Unknown 6
 
 ## Inventory
 
@@ -78,22 +78,26 @@ Each identity appears once below. Open its record or context for detail; exact o
 - [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) (canonical system branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip fe2085f59ef2664e039751945dfa58b9b7577cdb · [discovered](../history/events/evt_821338f5707849e6bfd4aadfd8524493.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 79211131853811f5587f07d127e7bcc9774fef49 · [tip_changed](../history/events/evt_62073296e4cf4a93b580466f38d77ec9.json) · 2 event(s)
+- [arch&#45;preserved&#47;retired&#45;generation&#45;1&#45;b704e703a55f](../branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd · [discovered](../history/events/evt_5688dfa19d9048b0af53dbbb11f148c7.json) · 1 event(s)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip 047372d8e7a00b18467351ed8be0b00df2a006f0 · [discovered](../history/events/evt_3ecb14f5c8b24b1db7444880700ff13e.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 047372d8e7a00b18467351ed8be0b00df2a006f0 · [discovered](../history/events/evt_3ecb14f5c8b24b1db7444880700ff13e.json) · 1 event(s)
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802 · [discovered](../history/events/evt_48ef743d438b454db8b1a09ba1704ae7.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802 · [discovered](../history/events/evt_48ef743d438b454db8b1a09ba1704ae7.json) · 1 event(s)
 - [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf · [discovered](../history/events/evt_f4946050ffc345e38dbd97c61709ecae.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf · [discovered](../history/events/evt_f4946050ffc345e38dbd97c61709ecae.json) · 1 event(s)
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip 057f74fee1de081ff59732db25e9344e3cbd2ed2 · [discovered](../history/events/evt_69a66b31a67c4eb7b5a947e32f3d31c8.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 057f74fee1de081ff59732db25e9344e3cbd2ed2 · [discovered](../history/events/evt_69a66b31a67c4eb7b5a947e32f3d31c8.json) · 1 event(s)
 
 Each row links to the latest branch receipt and most recent event; the machine-readable index lists every recorded event and its evidence. Recorded classifications are not authenticated decisions.

@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-18T08:30:43.030858+00:00",
+  "historical_role": "Unknown",
+  "id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "last_seen": "2026-12-18T08:30:43.030858+00:00",
+  "name": "arch-preserved/retired-generation-1-b704e703a55f",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd"
+}
