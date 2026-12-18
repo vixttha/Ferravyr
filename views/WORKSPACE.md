@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: ecc79fa8861f768fc110f1640c05b2dd3c5fd6aa
+Projection input head: 932ab1886e666cb70e1dcfd245a53fe5909ad875
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;36&#58;32&#46;578641&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;36&#58;44&#46;591872&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_e5b27136bb794843b714d4868c000395.json) — 5 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 4 · [Latest recorded receipt](../operations/receipts/op_054fcb80ea7f4d4f812c5c096c6a549d.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_e5b27136bb794843b714d4868c000395.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_8fbd6499b8c4409eb4b14a70edef875f.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -82,7 +81,7 @@ None recorded.
   - [Branch context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;
   - Recorded continuation at current revision: Use the project design catalog and owner direction before beginning development&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
 - [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
