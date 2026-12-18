@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: 53be6407e798965a4c3346b324b0189b5571294c
+Projection input head: b876cb6a80b0613e4ee30152b19ade2157cf031e
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;38&#58;58&#46;156185&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;39&#58;07&#46;917254&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,8 +33,9 @@ Known identities: 6 | Present: 6 | Absent: 0 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_eebc801247554b7881f1efd65eb3069d.json) — 8 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_aa56e84ecb4c47868661a51196c52090.json) — 9 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 8 · [Latest recorded receipt](../operations/receipts/op_6dd2e10f04cc4bfe9654d28f83142c14.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_aa56e84ecb4c47868661a51196c52090.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -49,7 +50,7 @@ Recorded branch events: 12. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -91,10 +92,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: System / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Not Started / Unknown / Unknown
   - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802 · [classification](../history/events/evt_34fed4f681c14264b9bf5d8d1889ec39.json) · 3 event(s) · [Context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
-- [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — present / fresh / identity observed
+- [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf · [context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json) · 2 event(s) · [Context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf · [context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_aa56e84ecb4c47868661a51196c52090.json) · [Context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_current_revision)
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
