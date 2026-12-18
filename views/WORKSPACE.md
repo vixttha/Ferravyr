@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: b4178966b72bc81e39be28d1ac0e5ac61c3a5e0d
+Projection input head: 1ce250fa16dee55bcae8b1a6a087cd9ec0313e31
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;40&#58;53&#46;092492&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;41&#58;01&#46;379878&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -80,7 +80,8 @@ None recorded.
   - [Branch context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json): Permanent project test case and evidence vault&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Run applicable tests only after corresponding implementation exists&#59; preserve receipts&#46;
   - Recorded continuation at current revision: Review the planned cases and record exact verification results when available&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_7fa213406f4343aea742cdef67cb1353.json) · basis uncertainty
+  - Uncertainty: metadata_operation_reconciliation_required
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose System; disposition Active; completion Not Started; integration Unknown; tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802
   - [Branch context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;
