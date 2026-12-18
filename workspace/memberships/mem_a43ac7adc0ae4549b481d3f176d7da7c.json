@@ -1,0 +1,27 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "basis": "excluded",
+  "branch_id": "br_d735fdd150b74e3eb56ec3bcbc42db51",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T08:35:29.417699+00:00",
+      "reference": "Owner-directed branch population; current canonical view and pinned branch evidence; preserve former generation as historical only",
+      "revision": "869553fd90bf209b48b1ceb0265dafd459dc0c3a",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "869553fd90bf209b48b1ceb0265dafd459dc0c3a",
+  "expected_tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+  "id": "mem_a43ac7adc0ae4549b481d3f176d7da7c",
+  "previous_membership_id": null,
+  "reason": "Previous canonical generation has been retired and is retained exclusively as historical evidence.",
+  "recorded_at": "2026-12-18T08:35:29.417699+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_c026e453609e450cb72a63cb4564a348"
+}
