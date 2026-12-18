@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 6587fd38228acc1b7a18f1c6c5e6e8956cb6d9b7
+Projection input head: b690ce62d32cee93f5d76b616d528f9a91a325d1
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;40&#58;26&#46;869282&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;40&#58;34&#46;596496&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_2b406650b24c48bf97f734233a93694d.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_d537108fa5cb46d5bcb875352a334036.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_2b406650b24c48bf97f734233a93694d.json) — pending; inspect actual readback; never redispatch automatically.
@@ -76,7 +76,7 @@ None recorded.
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 79211131853811f5587f07d127e7bcc9774fef49
   - Uncertainty: membership_not_evidenced
-- [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 047372d8e7a00b18467351ed8be0b00df2a006f0
+- [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 047372d8e7a00b18467351ed8be0b00df2a006f0
   - [Branch context](../history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json): Permanent project test case and evidence vault&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Run applicable tests only after corresponding implementation exists&#59; preserve receipts&#46;
   - Recorded continuation at current revision: Review the planned cases and record exact verification results when available&#46;

@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "cfc0aadb1bfdabd19bb814f0be7f500c98a73600c727ac4e1dc4c040f852af47",
+  "canonical_digest": "3114861a8bea56f0a498704d9697d2086de067deae1601ada42d30b56e11626f",
   "counts": {
     "not_participating": 1,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:40:26.869282+00:00",
+  "generated_at": "2026-12-18T08:40:34.596496+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 14,
-    "latest_event_path": "history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json",
+    "history_count": 15,
+    "latest_event_path": "history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json",
     "latest_receipt_path": "operations/receipts/op_d537108fa5cb46d5bcb875352a334036.json",
     "latest_request_path": "operations/requests/op_2b406650b24c48bf97f734233a93694d.json",
     "pending": [
@@ -134,7 +134,7 @@
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "6587fd38228acc1b7a18f1c6c5e6e8956cb6d9b7",
+  "source_head": "b690ce62d32cee93f5d76b616d528f9a91a325d1",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -195,7 +195,7 @@
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
@@ -203,7 +203,7 @@
       "membership_history": [],
       "name": "Lydite-Test-Vault",
       "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json",
       "recorded_membership": "Unresolved",
       "reports": [],
