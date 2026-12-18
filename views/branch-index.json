@@ -2,7 +2,9 @@
   "branches": [
     {
       "activity": "Unknown",
-      "attention": [],
+      "attention": [
+        "metadata_operation_reconciliation_required"
+      ],
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
@@ -44,6 +46,7 @@
       "observation_recorded_at": "2026-12-18T08:13:28.314590+00:00",
       "observation_source": "github:rest",
       "observed_activity": null,
+      "pending_metadata_operation_path": "operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -311,7 +314,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "8cb59e5797f00032979b7bce1187a5ed158d859a3cc59cd7a385000cb389f407",
+  "canonical_digest": "cc0505d612b7c60d09422fc440a746a4a07fec9ddf789472bd43ad95a4d4b236",
   "counts": {
     "absent": 0,
     "present": 5,
@@ -320,16 +323,22 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:13:28.322795+00:00",
+  "generated_at": "2026-12-18T08:29:07.907885+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 5,
     "latest_event_path": "history/events/evt_f4946050ffc345e38dbd97c61709ecae.json",
     "latest_receipt_path": null,
-    "latest_request_path": null,
-    "pending": [],
+    "latest_request_path": "operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json"
+      }
+    ],
     "receipt_count": 0,
-    "request_count": 0
+    "request_count": 1
   },
   "last_observed_at": "2026-12-18T08:13:28.314590+00:00",
   "last_successful_observation_at": "2026-12-18T08:13:28.314590+00:00",
@@ -360,11 +369,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "fe2085f59ef2664e039751945dfa58b9b7577cdb",
+  "source_head": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

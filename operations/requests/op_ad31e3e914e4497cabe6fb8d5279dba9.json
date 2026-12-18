@@ -1,0 +1,41 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload.",
+  "authorization": "Owner instruction in current Ferravyr session: retire the previous A.R.C.H generation completely and properly install A.R.C.H; preserve existing branch history.",
+  "branch_id": "br_d80ca3cea27e4e2a8bc4a0148471a2e6",
+  "expected_head": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+  "expected_refs": {
+    "A.R.C.H": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "expected_tip": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+  "expected_tree": "6cefac3719ce8b66714ecd6bd14d0bd47e7ca626",
+  "id": "op_ad31e3e914e4497cabe6fb8d5279dba9",
+  "kind": "canonical_migration",
+  "name": "A.R.C.H",
+  "operation": "canonical_migration",
+  "payload_digest": "c7de57230a45c81ca8374bb40a11d768d939e16552850a03c4a1b5dc89411918",
+  "planned_changes": [
+    {
+      "after": "562317600499097669a0142f636186af9ff0df44",
+      "before": "f54799ad35cd09668dc169de53749d27225fe1fd",
+      "path": "manifest.json"
+    },
+    {
+      "after": "562317600499097669a0142f636186af9ff0df44",
+      "before": "f54799ad35cd09668dc169de53749d27225fe1fd",
+      "path": "repository/repository.json"
+    }
+  ],
+  "preservation_plan": "preserve former canonical generation at exact original head; atomic replacement at reserved name",
+  "preservation_ref": "arch-preserved/retired-generation-1-b704e703a55f",
+  "reason": "Owner-directed retirement of the prior canonical generation and preservation of its exact history. Retain the verified v0.0.1.8 package and native records in the replacement canonical generation.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T08:29:05.445501+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "target_presence": "present"
+}

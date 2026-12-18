@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: fe2085f59ef2664e039751945dfa58b9b7577cdb
+Projection input head: b704e703a55f70b3f8e326a2c1386f102c6d8cdd
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;13&#58;28&#46;322795&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;29&#58;07&#46;907885&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,6 +33,8 @@ Known identities: 5 | Present: 5 | Absent: 0 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_f4946050ffc345e38dbd97c61709ecae.json) — use the branch record and machine-readable index to select other events.
+- [Latest operation request](../operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json) — 1 recorded requests; use operations/requests/ or operation_history for others.
+- [Request requiring reconciliation](../operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -47,7 +49,7 @@ Recorded branch events: 5. Use the machine-readable index, historical_timeline (
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -73,10 +75,10 @@ Search the JSON index or use the read-only library helper to filter independent 
 
 Each identity appears once below. Open its record or context for detail; exact observations and history remain linked.
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) (canonical system branch) — present / fresh / identity observed
+- [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) (canonical system branch) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip fe2085f59ef2664e039751945dfa58b9b7577cdb · [discovered](../history/events/evt_821338f5707849e6bfd4aadfd8524493.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_7223f6fbdcd24925a77c2edac3e3faa5.json) · tip fe2085f59ef2664e039751945dfa58b9b7577cdb · [discovered](../history/events/evt_821338f5707849e6bfd4aadfd8524493.json) · 1 event(s) · [Unresolved metadata operation](../operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
