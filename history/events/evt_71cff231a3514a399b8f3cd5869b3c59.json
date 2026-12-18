@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Active",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_5921029118fa46b581b2aed78cef7c43",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:41:46.186156+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/057f74fee1de081ff59732db25e9344e3cbd2ed2",
+      "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "6b5b79e9c2b93735b5dba9b1da1dfcc651a1340e",
+  "id": "evt_71cff231a3514a399b8f3cd5869b3c59",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Owner-authorized classification of observed branch responsibility; unsupported dimensions remain Unknown. Archive retention is a recorded label, not provider enforcement.",
+  "recorded_at": "2026-12-18T08:41:46.186156+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "9c14cfe1828f65380caa2884d27f5029c7660c13",
+  "workspace_membership_id": null
+}

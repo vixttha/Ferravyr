@@ -20,7 +20,7 @@
     "event_id": "evt_c23c7355f6b341378544363b92415d69",
     "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
   },
-  "disposition": "Unknown",
+  "disposition": "Active",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
   "historical_role": "Unknown",
   "id": "br_5921029118fa46b581b2aed78cef7c43",
@@ -32,7 +32,7 @@
   "possible_predecessors": [],
   "presence": "present",
   "previous_names": [],
-  "purpose": "Unknown",
+  "purpose": "Infrastructure",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
   "restrictions": "Unknown",
   "schema_version": 1,
