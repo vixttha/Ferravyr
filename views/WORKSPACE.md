@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 1ce250fa16dee55bcae8b1a6a087cd9ec0313e31
+Projection input head: 45f77440e74c73fa5137cfeff2b359420f3ccd76
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;41&#58;01&#46;379878&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;41&#58;09&#46;571146&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_aaac86769b5247d49dfcb19a3a4a7667.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_46ca30d0093848179f021c2fa8a307cb.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_aaac86769b5247d49dfcb19a3a4a7667.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_876972d250014a5fa76b56acdb407f83.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -81,7 +80,6 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Run applicable tests only after corresponding implementation exists&#59; preserve receipts&#46;
   - Recorded continuation at current revision: Review the planned cases and record exact verification results when available&#46;
   - [Latest decision](../workspace/memberships/mem_7fa213406f4343aea742cdef67cb1353.json) · basis uncertainty
-  - Uncertainty: metadata_operation_reconciliation_required
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose System; disposition Active; completion Not Started; integration Unknown; tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802
   - [Branch context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;
