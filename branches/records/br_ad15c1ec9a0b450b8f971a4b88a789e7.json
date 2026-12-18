@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Permanent project test case and evidence vault.",
+      "next_context": "Review the planned cases and record exact verification results when available.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Run applicable tests only after corresponding implementation exists; preserve receipts.",
+      "source_references": [
+        {
+          "path": "README.md",
+          "reference": "Pinned branch README and exact Git tree",
+          "revision": "047372d8e7a00b18467351ed8be0b00df2a006f0"
+        }
+      ],
+      "what_happened": "Installed Lydite v0.0.3 and seeded planned gameplay cases; README explicitly states they have not been executed."
+    },
+    "event_id": "evt_b81d8f110c8d42cab14c46ec36108ac1",
+    "revision": "047372d8e7a00b18467351ed8be0b00df2a006f0"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
   "historical_role": "Unknown",

@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "047372d8e7a00b18467351ed8be0b00df2a006f0"
+  },
+  "after_context": {
+    "description": "Permanent project test case and evidence vault.",
+    "next_context": "Review the planned cases and record exact verification results when available.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Run applicable tests only after corresponding implementation exists; preserve receipts.",
+    "source_references": [
+      {
+        "path": "README.md",
+        "reference": "Pinned branch README and exact Git tree",
+        "revision": "047372d8e7a00b18467351ed8be0b00df2a006f0"
+      }
+    ],
+    "what_happened": "Installed Lydite v0.0.3 and seeded planned gameplay cases; README explicitly states they have not been executed."
+  },
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "047372d8e7a00b18467351ed8be0b00df2a006f0"
+  },
+  "before_context": null,
+  "branch_id": "br_ad15c1ec9a0b450b8f971a4b88a789e7",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:39:58.035154+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/047372d8e7a00b18467351ed8be0b00df2a006f0",
+      "revision": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "8039e5e0d2ae315b24a72c9cf2901d0544ffd57c",
+  "id": "evt_b81d8f110c8d42cab14c46ec36108ac1",
+  "kind": "context",
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+  "recorded_at": "2026-12-18T08:39:58.035154+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1
+}
