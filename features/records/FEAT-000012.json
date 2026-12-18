@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Engineering sandbox",
+  "summary": "Experiment with machines, upgrades and combinations in a dedicated engineering and training environment.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Test a machine configuration outside career missions.",
+    "Test compatible combinations and reject incompatible recipes.",
+    "Keep experimental state separate from persistent career ownership as proposed."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

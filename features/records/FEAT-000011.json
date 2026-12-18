@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000011",
+  "title": "Squad AI and orders",
+  "summary": "Proposed AI-controlled allies and opponents with squad orders and role-aware behavior.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate ally response to an order.",
+    "Demonstrate opponent behavior and handling of unavailable units."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "IDEA-000006",
   "title": "Headquarters",
-  "summary": "Walkable upgradeable hangars and outdoor testing",
-  "kind": "process",
+  "summary": "Walkable and upgradeable indoor hangars and outdoor machine spaces, with physical cockpit entry and exit.",
+  "kind": "feature",
   "origin": {
     "created_by": "human",
     "source": "Ferravyr design conversation"
@@ -16,10 +16,16 @@
   "importance": "unknown",
   "complexity": "unknown",
   "categories": [
-    "gameplay"
+    "gameplay",
+    "Headquarters"
   ],
   "benefits": [],
   "risks": [],
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000003",
+    "IDEA-000005",
+    "IDEA-000008"
+  ],
   "evidence": []
 }

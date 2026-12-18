@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "Damage and recovery",
+  "summary": "Proposed localized damage, repair, recovery and energy or heat constraints across machine forms.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate damage and repair of an individual component.",
+    "Preserve applicable damage across transformation.",
+    "Define recovery and resource limits."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

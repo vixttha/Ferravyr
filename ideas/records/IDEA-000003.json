@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "IDEA-000003",
   "title": "Engineering",
-  "summary": "Manufacturer variants, upgrades and curated appearance presets",
-  "kind": "process",
+  "summary": "Multiple manufacturers may build the same animal with distinct chassis and upgrades; curated appearance presets rather than unrestricted cosmetic generation.",
+  "kind": "feature",
   "origin": {
     "created_by": "human",
     "source": "Ferravyr design conversation"
@@ -16,10 +16,15 @@
   "importance": "unknown",
   "complexity": "unknown",
   "categories": [
-    "gameplay"
+    "gameplay",
+    "Engineering"
   ],
   "benefits": [],
   "risks": [],
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000008"
+  ],
   "evidence": []
 }

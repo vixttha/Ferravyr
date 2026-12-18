@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000003",
   "title": "Engineering",
-  "summary": "Manufacturer variants, upgrades and curated appearance presets",
+  "summary": "Multiple manufacturers may build the same animal with distinct chassis and upgrades; curated appearance presets rather than unrestricted cosmetic generation.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000003"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Show distinct manufacturer variants of one animal.",
+    "Apply upgrades independently to owned machines.",
+    "Offer curated appearance presets; proposed range two to ten."
   ],
   "testing": {
     "status": "untested"

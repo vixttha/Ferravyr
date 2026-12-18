@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000001",
   "title": "Mechanical animals",
-  "summary": "Pilot animal-inspired machines individually",
+  "summary": "Individually pilot animal-inspired 3D machines in an alternate Earth where nations deploy mechanical animals in warfare.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,8 @@
     "IDEA-000001"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Animal identity is recognizable in silhouette and movement.",
+    "Individual machines are independently controllable."
   ],
   "testing": {
     "status": "untested"

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "IDEA-000007",
   "title": "Organization",
-  "summary": "Command fleets and personnel",
-  "kind": "process",
+  "summary": "Commander progression connects arena, warfare, engineering and free roam through fleet and personnel management.",
+  "kind": "feature",
   "origin": {
     "created_by": "human",
     "source": "Ferravyr design conversation"
@@ -16,10 +16,15 @@
   "importance": "unknown",
   "complexity": "unknown",
   "categories": [
-    "gameplay"
+    "gameplay",
+    "Command"
   ],
   "benefits": [],
   "risks": [],
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000006",
+    "IDEA-000008"
+  ],
   "evidence": []
 }

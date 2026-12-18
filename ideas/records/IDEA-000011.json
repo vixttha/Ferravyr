@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000011",
+  "title": "Squad AI and orders",
+  "summary": "Proposed AI-controlled allies and opponents with squad orders and role-aware behavior.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ferravyr design conversation"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "gameplay",
+    "AI"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000004",
+    "IDEA-000007"
+  ],
+  "evidence": []
+}

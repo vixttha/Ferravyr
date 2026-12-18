@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000004",
   "title": "Combat",
-  "summary": "Arena and alternate Earth warfare",
+  "summary": "Arena competition and global warfare on alternate Earth, with mechanical animal combat and minimal narrative emphasis.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000004"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Provide distinct arena and warfare objectives.",
+    "Allow individual and compatible combined machines to participate.",
+    "Keep mission outcomes distinct from sandbox experimentation."
   ],
   "testing": {
     "status": "untested"

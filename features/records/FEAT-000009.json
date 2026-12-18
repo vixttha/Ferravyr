@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000009",
+  "title": "Economy and logistics",
+  "summary": "Proposed contracts, rewards, salvage, procurement and maintenance costs to support persistent machine ownership.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000009"
+  ],
+  "acceptance_criteria": [
+    "Define acquisition and expenditure sources.",
+    "Demonstrate a contract reward and maintenance expense without negative inventory errors."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

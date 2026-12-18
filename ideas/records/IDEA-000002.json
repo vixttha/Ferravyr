@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "IDEA-000002",
   "title": "Transformation",
-  "summary": "Combine three or five compatible machines; weapon transformations",
-  "kind": "process",
+  "summary": "Compatible three- and five-machine combinations and optional weapon forms, with physically coherent component roles rather than universal compatibility.",
+  "kind": "feature",
   "origin": {
     "created_by": "human",
     "source": "Ferravyr design conversation"
@@ -16,10 +16,15 @@
   "importance": "unknown",
   "complexity": "unknown",
   "categories": [
-    "gameplay"
+    "gameplay",
+    "Transformation"
   ],
   "benefits": [],
   "risks": [],
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000003",
+    "IDEA-000004"
+  ],
   "evidence": []
 }

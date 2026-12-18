@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000007",
   "title": "Organization",
-  "summary": "Command fleets and personnel",
+  "summary": "Commander progression connects arena, warfare, engineering and free roam through fleet and personnel management.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Manage a roster of machines and personnel.",
+    "Issue squad orders in a proposed command scenario.",
+    "Show progression across activities without requiring a separate commander-only game."
   ],
   "testing": {
     "status": "untested"

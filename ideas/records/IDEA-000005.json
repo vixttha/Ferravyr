@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "IDEA-000005",
   "title": "Exploration",
-  "summary": "Regional free roam beyond missions",
-  "kind": "process",
+  "summary": "Free roam on reusable regional maps beyond mission boundaries, with exploration and optional activities.",
+  "kind": "feature",
   "origin": {
     "created_by": "human",
     "source": "Ferravyr design conversation"
@@ -16,10 +16,15 @@
   "importance": "unknown",
   "complexity": "unknown",
   "categories": [
-    "gameplay"
+    "gameplay",
+    "World"
   ],
   "benefits": [],
   "risks": [],
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000006",
+    "IDEA-000008"
+  ],
   "evidence": []
 }

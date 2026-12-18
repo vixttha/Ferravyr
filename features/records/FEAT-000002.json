@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000002",
   "title": "Transformation",
-  "summary": "Combine three or five compatible machines; weapon transformations",
+  "summary": "Compatible three- and five-machine combinations and optional weapon forms, with physically coherent component roles rather than universal compatibility.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000002"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Demonstrate a compatible three-unit and five-unit recipe.",
+    "Reject incompatible combinations.",
+    "Show coherent component placement and optional weapon transformation without unexplained geometry."
   ],
   "testing": {
     "status": "untested"

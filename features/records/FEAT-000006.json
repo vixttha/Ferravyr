@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000006",
   "title": "Headquarters",
-  "summary": "Walkable upgradeable hangars and outdoor testing",
+  "summary": "Walkable and upgradeable indoor hangars and outdoor machine spaces, with physical cockpit entry and exit.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000006"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Walk through indoor and outdoor headquarters areas.",
+    "Enter and exit a machine cockpit.",
+    "Demonstrate a facility upgrade and machine preparation area."
   ],
   "testing": {
     "status": "untested"

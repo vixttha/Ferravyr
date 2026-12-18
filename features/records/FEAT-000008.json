@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000008",
   "title": "Ownership",
-  "summary": "Persistent machines, facilities and progression",
+  "summary": "Persistent ownership of individual machines, facilities and career progression; proposed separation of sandbox experiments from career state.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000008"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Retain machine identity and upgrades across sessions.",
+    "Retain facility and career progression.",
+    "Prevent experimental sandbox changes from silently modifying career assets."
   ],
   "testing": {
     "status": "untested"

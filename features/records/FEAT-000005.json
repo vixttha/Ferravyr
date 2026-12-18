@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000005",
   "title": "Exploration",
-  "summary": "Regional free roam beyond missions",
+  "summary": "Free roam on reusable regional maps beyond mission boundaries, with exploration and optional activities.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
@@ -10,7 +10,9 @@
     "IDEA-000005"
   ],
   "acceptance_criteria": [
-    "Demonstrate the specified capability in an approved playable build."
+    "Enter a region outside a mission.",
+    "Reuse a region for missions and exploration.",
+    "Return to headquarters without requiring a mission completion."
   ],
   "testing": {
     "status": "untested"

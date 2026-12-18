@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000010",
+  "title": "Damage and recovery",
+  "summary": "Proposed localized damage, repair, recovery and energy or heat constraints across machine forms.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ferravyr design conversation"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "gameplay",
+    "Simulation"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000006",
+    "IDEA-000008"
+  ],
+  "evidence": []
+}
