@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Primary Ferravyr product branch.",
+      "next_context": "Use the project design catalog and owner direction before beginning development.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Design and implementation remain open; no game implementation is established by this tree.",
+      "source_references": [
+        {
+          "path": "README.md",
+          "reference": "Pinned branch README and exact Git tree",
+          "revision": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+        }
+      ],
+      "what_happened": "Initial commit contains README.md only."
+    },
+    "event_id": "evt_b28ddce6f9604c0b92cd66a3704d09df",
+    "revision": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
   "historical_role": "Unknown",

@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "after_context": {
+    "description": "Primary Ferravyr product branch.",
+    "next_context": "Use the project design catalog and owner direction before beginning development.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Design and implementation remain open; no game implementation is established by this tree.",
+    "source_references": [
+      {
+        "path": "README.md",
+        "reference": "Pinned branch README and exact Git tree",
+        "revision": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+      }
+    ],
+    "what_happened": "Initial commit contains README.md only."
+  },
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "main",
+    "presence": "present",
+    "tip": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "before_context": null,
+  "branch_id": "br_75d827c4106b42178f6fadbb77f26439",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:36:21.234712+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/c0a9ce65dc95062f0a57c5ede32cd4410d19a802",
+      "revision": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "e9d772a586b80292e224184d5122964c2d635d2a",
+  "id": "evt_b28ddce6f9604c0b92cd66a3704d09df",
+  "kind": "context",
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+  "recorded_at": "2026-12-18T08:36:21.234712+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1
+}
