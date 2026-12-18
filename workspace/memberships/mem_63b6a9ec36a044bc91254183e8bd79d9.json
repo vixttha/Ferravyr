@@ -1,0 +1,27 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "basis": "uncertainty",
+  "branch_id": "br_bc9cf016b6ec4109b05850775f452a39",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T08:39:32.447981+00:00",
+      "reference": "Owner-directed branch population; scope and release evidence not established",
+      "revision": "97ed0f17c281459e9ae6ff94939b9edb55faf1a6",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "97ed0f17c281459e9ae6ff94939b9edb55faf1a6",
+  "expected_tip": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+  "id": "mem_63b6a9ec36a044bc91254183e8bd79d9",
+  "previous_membership_id": null,
+  "reason": "No exact owner-selected current implementation scope or release condition has been established; retain branch context without inventing workspace participation.",
+  "recorded_at": "2026-12-18T08:39:32.447981+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Unresolved",
+  "workspace_id": "ws_c026e453609e450cb72a63cb4564a348"
+}

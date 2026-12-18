@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 97ed0f17c281459e9ae6ff94939b9edb55faf1a6
+Projection input head: 453dbd2ef6bc9070614243540663d321e83591ee
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;39&#58;33&#46;349773&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;39&#58;41&#46;339910&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -87,6 +87,7 @@ None recorded.
   - [Branch context](../history/events/evt_82603b53253e4770b40bc3e6cb2ee595.json): Permanent project idea and feature catalog&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Maintain the catalog and record decisions&#44; actual implementation and evidence independently&#46;
   - Recorded continuation at current revision: Review the canonical idea and feature records before new design or development&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_63b6a9ec36a044bc91254183e8bd79d9.json) · basis uncertainty
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
   - Uncertainty: membership_not_evidenced
