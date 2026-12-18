@@ -1,0 +1,31 @@
+{
+  "coverage": "complete",
+  "expected_head": "fe2085f59ef2664e039751945dfa58b9b7577cdb",
+  "id": "obs_7223f6fbdcd24925a77c2edac3e3faa5",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-18T08:12:59Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "GitHub REST visible repository branches; two matching full branch listings and empty next page; owner-authorized manual initialization",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-18T08:12:56Z"
+  },
+  "recorded_at": "2026-12-18T08:13:28.314590+00:00",
+  "refs": {
+    "A.R.C.H": "fe2085f59ef2664e039751945dfa58b9b7577cdb",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "source": "github:rest"
+}

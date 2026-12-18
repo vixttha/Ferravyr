@@ -1,0 +1,12 @@
+{
+  "canonical_branch": "A.R.C.H",
+  "default_branch": "main",
+  "id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "installed_at": "2026-12-18T08:13:28.314285+00:00",
+  "provider": "github",
+  "provider_id": 1501713751,
+  "repository": "vixttha/Ferravyr",
+  "schema_version": 1,
+  "source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "workspace_id": "ws_c026e453609e450cb72a63cb4564a348"
+}
