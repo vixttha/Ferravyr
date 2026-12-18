@@ -1,0 +1,42 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Connected GitHub owner identity and admin/push checked against exact repository and refs; explicit current owner request.",
+  "authorization": "Owner explicitly requested native Provenistem validation and refresh of A.R.C.H to reflect the latest Provenistem commit. Update revision-bound context from verified catalog evidence only.",
+  "branch_id": "br_bc9cf016b6ec4109b05850775f452a39",
+  "expected_head": "2c7b2c9cb3d0318dbec37d9449f221102b1709b6",
+  "expected_refs": {
+    "A.R.C.H": "2c7b2c9cb3d0318dbec37d9449f221102b1709b6",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "10a8e3adc96c036659832b60f1b700efb13eebce",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "expected_tip": "10a8e3adc96c036659832b60f1b700efb13eebce",
+  "expected_tree": "b9890b1cd1bbd6bff69eee6548ca5cb38f6e5d00",
+  "id": "op_c64cd0f4afb1406eab952a02834e630f",
+  "kind": "metadata",
+  "name": "Provenistem",
+  "operation": "context_decision",
+  "payload_digest": "6fe516f752b3ecc52f822806bad26ea7724a39cf91e37c08fd09e77c4ab47f41",
+  "planned_changes": [
+    {
+      "after": "4e63691d4f416162b6cef54065f32b5eae2ff47d",
+      "before": "ff12d5a510edb0c8bb8f74b1571c69e16a316e8f",
+      "path": "branches/records/br_bc9cf016b6ec4109b05850775f452a39.json"
+    },
+    {
+      "after": "8d6364435cd986f494ccac7d5e264ca7af0b6a20",
+      "before": null,
+      "path": "history/events/evt_b2421d594d384477968a1ed28789f4ba.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Refresh context to the actually validated latest Provenistem revision; preserve prior context and all lifecycle/workspace decisions.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T08:56:00.182385+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "target_presence": "present"
+}
