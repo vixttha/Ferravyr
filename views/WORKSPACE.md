@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 98a6234005c0b1172406b72285b8a103abaa3d72
+Projection input head: 8039e5e0d2ae315b24a72c9cf2901d0544ffd57c
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;39&#58;49&#46;192343&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;39&#58;58&#46;812318&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T08&#58;30&#58;43&#46;030858&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -31,8 +31,9 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_a6f6f7ec8e2d4e35a01d50fbb0d60faf.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_5c0420955aa54557a4b2b67ae4cc02c1.json) — 10 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json) — 11 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 10 · [Latest recorded receipt](../operations/receipts/op_814a31b9573c419a812616f0798796b7.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_196bbb4a1572419bb97d8ad36e388693.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -76,7 +77,7 @@ None recorded.
 - [A&#46;R&#46;C&#46;H](../branches/records/br_d80ca3cea27e4e2a8bc4a0148471a2e6.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 79211131853811f5587f07d127e7bcc9774fef49
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 047372d8e7a00b18467351ed8be0b00df2a006f0
-  - Uncertainty: membership_not_evidenced
+  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [main](../branches/records/br_75d827c4106b42178f6fadbb77f26439.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose System; disposition Active; completion Not Started; integration Unknown; tip c0a9ce65dc95062f0a57c5ede32cd4410d19a802
   - [Branch context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;

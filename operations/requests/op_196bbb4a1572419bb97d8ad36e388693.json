@@ -1,0 +1,42 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "branch_id": "br_ad15c1ec9a0b450b8f971a4b88a789e7",
+  "expected_head": "8039e5e0d2ae315b24a72c9cf2901d0544ffd57c",
+  "expected_refs": {
+    "A.R.C.H": "8039e5e0d2ae315b24a72c9cf2901d0544ffd57c",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "expected_tip": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+  "expected_tree": "c2107ea42d87f2080a54881fb5797212445c1a79",
+  "id": "op_196bbb4a1572419bb97d8ad36e388693",
+  "kind": "metadata",
+  "name": "Lydite-Test-Vault",
+  "operation": "context_decision",
+  "payload_digest": "2f2df28775cf0cafae3185c46e2d371079b0809dd76884810033abd2e7e265fc",
+  "planned_changes": [
+    {
+      "after": "fec2d71f6766c000ffd746ee3bbf1355c0eef69f",
+      "before": "276a5781d1546ec115bd216f8a26de17324c5c13",
+      "path": "branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json"
+    },
+    {
+      "after": "6a8e04cd088fc024af36e88044fc7166cc949775",
+      "before": null,
+      "path": "history/events/evt_b81d8f110c8d42cab14c46ec36108ac1.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T08:39:58.035154+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "target_presence": "present"
+}
