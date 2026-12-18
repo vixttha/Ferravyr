@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ferravyr
 
-Projection input head: 9077fb6a77b2f217b3df0e039a1625c19564fefd
+Projection input head: ea6e97417a78bafa8f6c843191f9124f2b93a20a
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;34&#58;22&#46;574548&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;34&#58;37&#46;634475&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 6 | Present: 6 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_25baa9ee346d428e93737efbca48173b.json) — 2 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 1 · [Latest recorded receipt](../operations/receipts/op_0e1b3f124ec342c7a639a30629329f72.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_25baa9ee346d428e93737efbca48173b.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 2 · [Latest recorded receipt](../operations/receipts/op_6617ebc220984973b8db76301fb84386.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 8. Use the machine-readable index, historical_timeline (
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -80,10 +79,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip 79211131853811f5587f07d127e7bcc9774fef49 · [tip_changed](../history/events/evt_62073296e4cf4a93b580466f38d77ec9.json) · 2 event(s)
-- [arch&#45;preserved&#47;retired&#45;generation&#45;1&#45;b704e703a55f](../branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [arch&#45;preserved&#47;retired&#45;generation&#45;1&#45;b704e703a55f](../branches/records/br_d735fdd150b74e3eb56ec3bcbc42db51.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd · [context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_25baa9ee346d428e93737efbca48173b.json) · [Context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json): Retired first canonical A&#46;R&#46;C&#46;H generation&#44; retained at its exact original head&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json) · tip b704e703a55f70b3f8e326a2c1386f102c6d8cdd · [context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json) · 2 event(s) · [Context](../history/events/evt_e49a66c6a2be4f75bc8f655f98096425.json): Retired first canonical A&#46;R&#46;C&#46;H generation&#44; retained at its exact original head&#46; (recorded_current_revision)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ad15c1ec9a0b450b8f971a4b88a789e7.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
