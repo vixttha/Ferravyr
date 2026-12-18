@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: a9db5d2a7e7337b131da585774fbfad79af14368
+Projection input head: 7cb3b1f1aedd821f4bf8d4e6b8fc4f576fa01819
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;38&#58;16&#46;840708&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;38&#58;24&#46;961109&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -82,7 +82,8 @@ None recorded.
   - [Branch context](../history/events/evt_b28ddce6f9604c0b92cd66a3704d09df.json): Primary Ferravyr product branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Design and implementation remain open&#59; no game implementation is established by this tree&#46;
   - Recorded continuation at current revision: Use the project design catalog and owner direction before beginning development&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_707b889db7964fa69afb15f7bb833d2f.json) · basis uncertainty
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Provenistem](../branches/records/br_bc9cf016b6ec4109b05850775f452a39.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip fdfc815971bad587d91c48d5ac48fede6c3cf8cf
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
