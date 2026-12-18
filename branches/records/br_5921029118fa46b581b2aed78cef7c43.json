@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Permanent revision-bound code and evidence navigation infrastructure.",
+      "next_context": "Use the native read and verification instructions; do not infer a game implementation or release.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Import and verify actual Ferravyr source evidence as implementation becomes available.",
+      "source_references": [
+        {
+          "path": "README.md",
+          "reference": "Pinned branch README and exact Git tree",
+          "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+        }
+      ],
+      "what_happened": "Installed the Veraphify upstream main runtime and evidence workspace; README identifies v0.0.9.6 development candidate."
+    },
+    "event_id": "evt_c23c7355f6b341378544363b92415d69",
+    "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
   "historical_role": "Unknown",

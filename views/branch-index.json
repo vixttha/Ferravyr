@@ -1018,7 +1018,26 @@
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context": {
+        "data": {
+          "description": "Permanent revision-bound code and evidence navigation infrastructure.",
+          "next_context": "Use the native read and verification instructions; do not infer a game implementation or release.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Import and verify actual Ferravyr source evidence as implementation becomes available.",
+          "source_references": [
+            {
+              "path": "README.md",
+              "reference": "Pinned branch README and exact Git tree",
+              "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+            }
+          ],
+          "what_happened": "Installed the Veraphify upstream main runtime and evidence workspace; README identifies v0.0.9.6 development candidate."
+        },
+        "event_id": "evt_c23c7355f6b341378544363b92415d69",
+        "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+      },
+      "context_status": "recorded_current_revision",
       "current_presence": "present",
       "default_branch": false,
       "disposition": "Unknown",
@@ -1040,6 +1059,77 @@
           "occurred_at": null,
           "path": "history/events/evt_69a66b31a67c4eb7b5a947e32f3d31c8.json",
           "recorded_at": "2026-12-18T08:13:28.314590+00:00",
+          "source": "github:rest"
+        },
+        {
+          "after": {
+            "name": "Veraphify",
+            "presence": "present",
+            "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+          },
+          "before": {
+            "name": "Veraphify",
+            "presence": "present",
+            "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+          },
+          "chronology": "occurrence_unavailable",
+          "context_decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "Veraphify",
+              "presence": "present",
+              "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+            },
+            "after_context": {
+              "description": "Permanent revision-bound code and evidence navigation infrastructure.",
+              "next_context": "Use the native read and verification instructions; do not infer a game implementation or release.",
+              "pull_requests": [],
+              "relationships": [],
+              "remaining": "Import and verify actual Ferravyr source evidence as implementation becomes available.",
+              "source_references": [
+                {
+                  "path": "README.md",
+                  "reference": "Pinned branch README and exact Git tree",
+                  "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+                }
+              ],
+              "what_happened": "Installed the Veraphify upstream main runtime and evidence workspace; README identifies v0.0.9.6 development candidate."
+            },
+            "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+            "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+            "before": {
+              "name": "Veraphify",
+              "presence": "present",
+              "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+            },
+            "before_context": null,
+            "branch_id": "br_5921029118fa46b581b2aed78cef7c43",
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-18T08:41:18.535036+00:00",
+                "reference": "https://github.com/vixttha/Ferravyr/tree/057f74fee1de081ff59732db25e9344e3cbd2ed2",
+                "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+                "source": "GitHub"
+              }
+            ],
+            "expected_head": "b3c391b53b9b6507ed53def83de7c16f15c3c6fd",
+            "id": "evt_c23c7355f6b341378544363b92415d69",
+            "kind": "context",
+            "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+            "occurred_at": null,
+            "previous_context_id": null,
+            "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+            "recorded_at": "2026-12-18T08:41:18.535036+00:00",
+            "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+            "schema_version": 1
+          },
+          "id": "evt_c23c7355f6b341378544363b92415d69",
+          "kind": "context",
+          "observation_path": "observations/runs/obs_a3aeeeb0b367463b881ff7a2fcbb35b4.json",
+          "occurred_at": null,
+          "path": "history/events/evt_c23c7355f6b341378544363b92415d69.json",
+          "recorded_at": "2026-12-18T08:41:18.535036+00:00",
           "source": "github:rest"
         }
       ],
@@ -1076,7 +1166,7 @@
       "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
     }
   ],
-  "canonical_digest": "74929fb0dca8db866cd7deabd8b26fced8f68b40a1ff6a30c6389ed5bd0d87fb",
+  "canonical_digest": "0fd9a210be75dd9f824e525b4d4fcf89ad76e5400657354c1087a710ad43454f",
   "counts": {
     "absent": 0,
     "present": 6,
@@ -1085,11 +1175,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:41:19.562787+00:00",
+  "generated_at": "2026-12-18T08:41:27.538381+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 15,
-    "latest_event_path": "history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json",
+    "history_count": 16,
+    "latest_event_path": "history/events/evt_c23c7355f6b341378544363b92415d69.json",
     "latest_receipt_path": "operations/receipts/op_876972d250014a5fa76b56acdb407f83.json",
     "latest_request_path": "operations/requests/op_939714370b944e0493da1f2072d904e9.json",
     "pending": [
@@ -1135,7 +1225,7 @@
   },
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "b3c391b53b9b6507ed53def83de7c16f15c3c6fd",
+  "source_head": "f6cf4453f1e540ed8c18abc23bc14ba272cab9b8",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

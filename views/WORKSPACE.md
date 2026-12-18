@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: b3c391b53b9b6507ed53def83de7c16f15c3c6fd
+Projection input head: f6cf4453f1e540ed8c18abc23bc14ba272cab9b8
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T08&#58;41&#58;19&#46;562787&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T08&#58;41&#58;27&#46;538381&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_65b2cf7487eb4d02ad0238f55ed2213d.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_c23c7355f6b341378544363b92415d69.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_939714370b944e0493da1f2072d904e9.json) — 14 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_876972d250014a5fa76b56acdb407f83.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_939714370b944e0493da1f2072d904e9.json) — pending; inspect actual readback; never redispatch automatically.
@@ -92,4 +92,7 @@ None recorded.
   - Recorded continuation at current revision: Review the canonical idea and feature records before new design or development&#46;
   - [Latest decision](../workspace/memberships/mem_63b6a9ec36a044bc91254183e8bd79d9.json) · basis uncertainty
 - [Veraphify](../branches/records/br_5921029118fa46b581b2aed78cef7c43.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 057f74fee1de081ff59732db25e9344e3cbd2ed2
+  - [Branch context](../history/events/evt_c23c7355f6b341378544363b92415d69.json): Permanent revision&#45;bound code and evidence navigation infrastructure&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Import and verify actual Ferravyr source evidence as implementation becomes available&#46;
+  - Recorded continuation at current revision: Use the native read and verification instructions&#59; do not infer a game implementation or release&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required

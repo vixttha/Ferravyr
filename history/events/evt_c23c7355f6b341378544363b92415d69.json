@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+  },
+  "after_context": {
+    "description": "Permanent revision-bound code and evidence navigation infrastructure.",
+    "next_context": "Use the native read and verification instructions; do not infer a game implementation or release.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Import and verify actual Ferravyr source evidence as implementation becomes available.",
+    "source_references": [
+      {
+        "path": "README.md",
+        "reference": "Pinned branch README and exact Git tree",
+        "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+      }
+    ],
+    "what_happened": "Installed the Veraphify upstream main runtime and evidence workspace; README identifies v0.0.9.6 development candidate."
+  },
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "before": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "057f74fee1de081ff59732db25e9344e3cbd2ed2"
+  },
+  "before_context": null,
+  "branch_id": "br_5921029118fa46b581b2aed78cef7c43",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T08:41:18.535036+00:00",
+      "reference": "https://github.com/vixttha/Ferravyr/tree/057f74fee1de081ff59732db25e9344e3cbd2ed2",
+      "revision": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "b3c391b53b9b6507ed53def83de7c16f15c3c6fd",
+  "id": "evt_c23c7355f6b341378544363b92415d69",
+  "kind": "context",
+  "observation_id": "obs_a3aeeeb0b367463b881ff7a2fcbb35b4",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record the actual branch responsibility, current state and next context from pinned evidence.",
+  "recorded_at": "2026-12-18T08:41:18.535036+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1
+}
