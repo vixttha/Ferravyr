@@ -1,0 +1,39 @@
+{
+  "branch_id": "br_d80ca3cea27e4e2a8bc4a0148471a2e6",
+  "changed_records": [
+    {
+      "after": "562317600499097669a0142f636186af9ff0df44",
+      "before": "f54799ad35cd09668dc169de53749d27225fe1fd",
+      "path": "manifest.json"
+    },
+    {
+      "after": "562317600499097669a0142f636186af9ff0df44",
+      "before": "f54799ad35cd09668dc169de53749d27225fe1fd",
+      "path": "repository/repository.json"
+    }
+  ],
+  "expected_head": "58b88964040b368e486e9044f8750137a51db754",
+  "id": "op_0e1b3f124ec342c7a639a30629329f72",
+  "intent_head": "ba4a0f4dcd7a7db1cb9da98fe376c319a14041a7",
+  "kind": "canonical_migration",
+  "limitations": [],
+  "observed_head": "58b88964040b368e486e9044f8750137a51db754",
+  "observed_refs": {
+    "A.R.C.H": "58b88964040b368e486e9044f8750137a51db754",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "observed_tree": "bfcedb09e38b9906f00559c34bc30a41ce1ab570",
+  "operation": "canonical_migration",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-18T08:30:20.120022+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "request_id": "op_ad31e3e914e4497cabe6fb8d5279dba9",
+  "schema_version": 1
+}

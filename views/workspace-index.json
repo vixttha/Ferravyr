@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "6e72aeaa70c2534e61a9618a9db6d05562943616838fa43fcbdd4c3120ba78fa",
+  "canonical_digest": "220c0817769959f3a88eeacc5153d4b01e9b814ea78505db7e4961a23fe058cb",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T08:29:55.257373+00:00",
+  "generated_at": "2026-12-18T08:30:20.120022+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 5,
     "latest_event_path": "history/events/evt_f4946050ffc345e38dbd97c61709ecae.json",
-    "latest_receipt_path": null,
+    "latest_receipt_path": "operations/receipts/op_0e1b3f124ec342c7a639a30629329f72.json",
     "latest_request_path": "operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_ad31e3e914e4497cabe6fb8d5279dba9.json"
-      }
-    ],
-    "receipt_count": 0,
+    "pending": [],
+    "receipt_count": 1,
     "request_count": 1
   },
   "last_observed_at": "2026-12-18T08:13:28.314590+00:00",
@@ -55,12 +49,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/Ferravyr",
   "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
-  "source_head": "ba4a0f4dcd7a7db1cb9da98fe376c319a14041a7",
+  "source_head": "58b88964040b368e486e9044f8750137a51db754",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -89,8 +83,7 @@
       "scopes": [],
       "tip": "fe2085f59ef2664e039751945dfa58b9b7577cdb",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {
