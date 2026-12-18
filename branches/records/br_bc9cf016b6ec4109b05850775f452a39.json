@@ -10,15 +10,25 @@
       "remaining": "Maintain the catalog and record decisions, actual implementation and evidence independently.",
       "source_references": [
         {
-          "path": "README.md",
-          "reference": "Pinned branch README and exact Git tree",
-          "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+          "path": "ideas/INDEX.md",
+          "reference": "Pinned canonical idea index, native structural check passed",
+          "revision": "10a8e3adc96c036659832b60f1b700efb13eebce"
+        },
+        {
+          "path": "features/INDEX.md",
+          "reference": "Pinned canonical feature index, native structural check passed",
+          "revision": "10a8e3adc96c036659832b60f1b700efb13eebce"
+        },
+        {
+          "path": "tools/library.py",
+          "reference": "Native validator check and check --context passed on exact pinned Git tree",
+          "revision": "10a8e3adc96c036659832b60f1b700efb13eebce"
         }
       ],
-      "what_happened": "Provenistem v0.0.2.32 catalog contains eight Ferravyr design pillars as unimplemented idea and feature records."
+      "what_happened": "Provenistem v0.0.2.32 has 12 canonical ideas, 12 corresponding feature records and 12 idea context dossiers. Native check and check --context passed against the exact pinned Git tree. The catalog is structural design evidence, not proof of game implementation or feature approval."
     },
-    "event_id": "evt_82603b53253e4770b40bc3e6cb2ee595",
-    "revision": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf"
+    "event_id": "evt_b2421d594d384477968a1ed28789f4ba",
+    "revision": "10a8e3adc96c036659832b60f1b700efb13eebce"
   },
   "disposition": "Active",
   "first_seen": "2026-12-18T08:13:28.314590+00:00",
