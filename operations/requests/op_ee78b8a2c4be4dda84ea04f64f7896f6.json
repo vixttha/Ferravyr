@@ -1,0 +1,37 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Connected GitHub account vixttha (repository owner; admin and push permission verified) and explicit current owner instruction, bound to existing canonical head and generation migration payload. Earlier explicit owner approval to finish branch population; exact pinned target and payload bound.",
+  "authorization": "Owner-approved Ferravyr A.R.C.H population in current session; record branch responsibility and workspace disposition from pinned source evidence, with no provider lifecycle operation.",
+  "branch_id": "br_75d827c4106b42178f6fadbb77f26439",
+  "expected_head": "a9db5d2a7e7337b131da585774fbfad79af14368",
+  "expected_refs": {
+    "A.R.C.H": "a9db5d2a7e7337b131da585774fbfad79af14368",
+    "Lydite-Test-Vault": "047372d8e7a00b18467351ed8be0b00df2a006f0",
+    "Provenistem": "fdfc815971bad587d91c48d5ac48fede6c3cf8cf",
+    "Veraphify": "057f74fee1de081ff59732db25e9344e3cbd2ed2",
+    "arch-preserved/retired-generation-1-b704e703a55f": "b704e703a55f70b3f8e326a2c1386f102c6d8cdd",
+    "main": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802"
+  },
+  "expected_tip": "c0a9ce65dc95062f0a57c5ede32cd4410d19a802",
+  "expected_tree": "0967e236377009c517d3ddb0164921016adb6dbd",
+  "id": "op_ee78b8a2c4be4dda84ea04f64f7896f6",
+  "kind": "metadata",
+  "name": "main",
+  "operation": "workspace_decision",
+  "payload_digest": "75286d827f81cca4b6995dded500fae1819a399d999697f586940eb91b311ea0",
+  "planned_changes": [
+    {
+      "after": "7f3e992293b6e8cfb8d8b39952b0ca87c2e054a6",
+      "before": null,
+      "path": "workspace/memberships/mem_707b889db7964fa69afb15f7bb833d2f.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "No exact owner-selected current implementation scope or release condition has been established; retain branch context without inventing workspace participation.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T08:38:16.158751+00:00",
+  "repository_id": "repo_49c06a679f5b489da54dabb196cfef93",
+  "schema_version": 1,
+  "target_presence": "present"
+}
